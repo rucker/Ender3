@@ -1,0 +1,20 @@
+# PrusaSlicer's own live application state — not part of this profile pack.
+# These are regenerated locally by the app and must never be committed:
+# physical_printer/ holds real OctoPrint API keys, and this repo is public.
+PrusaSlicer/PrusaSlicer.ini
+PrusaSlicer/PrusaSlicer_config_bundle.ini
+PrusaSlicer/Filament Profiles.ini
+PrusaSlicer/cache/
+PrusaSlicer/snapshots/
+PrusaSlicer/physical_printer/
+
+# Vendor config bundles (Creality/PrusaResearch) are downloaded and updated by
+# PrusaSlicer itself via "Configuration update available" — not our content,
+# and tracking them just produces permanent, unreviewed drift on every update.
+PrusaSlicer/vendor/*.ini
+PrusaSlicer/vendor/*.idx
+PrusaSlicer/vendor/PrusaResearch/
+
+# Orphaned vendor resource files, unreferenced by any profile we keep.
+PrusaSlicer/printer/Creality_Ender_logo.svg
+PrusaSlicer/printer/Ender3v2_bed_texture.png
